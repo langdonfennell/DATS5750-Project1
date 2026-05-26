@@ -7,7 +7,6 @@
     "@emotion/styled": "^11.6.0",
     "@mui/material": "^5.3.1",
     "@mui/styles": "^5.3.0",
-    "env-cmd": "^10.1.0",
     "express": "^4.21.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
@@ -40,6 +39,7 @@
     ]
   },
   "devDependencies": {
+    "env-cmd": "^11.0.0",
     "ncp": "^2.0.0",
     "rimraf": "^3.0.2"
   }

@@ -1,76 +1,76 @@
 {
     "products": [
         {
-            "id": "OLJCESPC7Z",
-            "name": "Vintage Typewriter",
-            "description": "This typewriter looks good in your living room.",
-            "picture": "static/img/products/typewriter.jpg",
-            "cost": 67.99,
-            "categories": ["vintage"]
+            "id": "1001",
+            "name": "Duotone EVO",
+            "description": "The original Duotone EVO.",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/EVO26_Original.webp",
+            "cost": 1479.00,
+            "categories": ["kites"]
         },
         {
-            "id": "66VCHSJNUP",
-            "name": "Vintage Camera Lens",
-            "description": "You won't have a camera to use it and it probably doesn't work anyway.",
-            "picture": "static/img/products/camera-lens.jpg",
-            "cost": 12.49,
-            "categories": ["photography", "vintage"]
+            "id": "1002",
+            "name": "Duotone EVO SLS",
+            "description": "The Stronger Lighter Superior (SLS) EVO.",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/EVO26_SLS_CC13.webp",
+            "cost": 1999.00,
+            "categories": ["kites"]
         },
         {
-            "id": "1YMWWN1N4O",
-            "name": "Home Barista Kit",
-            "description": "Always wanted to brew coffee with Chemex and Aeropress at home?",
-            "picture": "static/img/products/barista-kit.jpg",
-            "cost": 124,
-            "categories": ["cookware"]
+            "id": "1003",
+            "name": "Duotone EVO D/LAB",
+            "description": "The ultimate high-performance EVO!",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/EVO_DLAB_CC14_2026.webp",
+            "cost": 2719.00,
+            "categories": ["kites"]
         },
         {
-            "id": "L9ECAV7KIM",
-            "name": "Terrarium",
-            "description": "This terrarium will looks great in your white painted living room.",
-            "picture": "static/img/products/terrarium.jpg",
-            "cost": 36.45,
-            "categories": ["gardening"]
+            "id": "1004",
+            "name": "Duotone Rebel SLS",
+            "description": "The Stronger Lighter Superior (SLS) Rebel.",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/REBEL26_SLS_C07.webp",
+            "cost": 1989.00,
+            "categories": ["kites"]
         },
         {
-            "id": "2ZYFJ3GM2N",
-            "name": "Film Camera",
-            "description": "This camera looks like it's a film camera, but it's actually digital.",
-            "picture": "static/img/products/film-camera.jpg",
-            "cost": 2245,
-            "categories": ["photography", "vintage"]
+            "id": "1005",
+            "name": "Duotone Rebel D/LAB",
+            "description": "The ultimate high-performance Rebel!",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/REBEL26_SLS_C07.webp",
+            "cost": 3129.00,
+            "categories": ["kites"]
         },
         {
-            "id": "0PUK6V6EV0",
-            "name": "Vintage Record Player",
-            "description": "It still works.",
-            "picture": "static/img/products/record-player.jpg",
-            "cost": 65.50,
-            "categories": ["music", "vintage"]
+            "id": "2001",
+            "name": "Jaime Concept Blue",
+            "description": "A continuation of the legendary Jaime twintips legacy and with a sustainable approach.",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/REBEL26_DLAB.webp",
+            "cost": 819.00,
+            "categories": ["boards"]
         },
         {
-            "id": "LS4PSXUNUM",
-            "name": "Metal Camping Mug",
-            "description": "You probably don't go camping that often but this is better than plastic cups.",
-            "picture": "static/img/products/camp-mug.jpg",
-            "cost": 24.33,
-            "categories": ["cookware"]
+            "id": "2002",
+            "name": "Select Concept Blue",
+            "description": "The more sustainable version of a Select, designed for riders who value both performance and environmental responsibility.",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/SELECT_CB_2026.webp",
+            "cost": 799.00,
+            "categories": ["boards"]
         },
         {
-            "id": "9SIQT8TOJO",
-            "name": "City Bike",
-            "description": "This single gear bike probably cannot climb the hills of San Francisco.",
-            "picture": "static/img/products/city-bike.jpg",
-            "cost": 789.50,
-            "categories": ["cycling"]
+            "id": "3001",
+            "name": "Trust Bar Quad Control",
+            "description": "The well known Duotone Kiteboarding Trust Bar.",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/TB26.webp",
+            "cost": 619.00,
+            "categories": ["bars"]
         },
         {
-            "id": "6E92ZMYYFZ",
-            "name": "Air Plant",
-            "description": "Have you ever wondered whether air plants need water? Buy one and figure out.",
-            "picture": "static/img/products/air-plant.jpg",
-            "cost": 12.30,
-            "categories": ["gardening"]
+            "id": "3002",
+            "name": "Quick Rel Kit Freeride",
+            "description": "Freeride chicken loop, usable with any Duotone bar.",
+            "picture": "https://storage.googleapis.com/lbf-project1-pictures/New%20Products/FreeRide_Loop.webp",
+            "cost": 109.00,
+            "categories": ["bars"]
         }
     ]
 }

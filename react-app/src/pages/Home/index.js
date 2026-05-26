@@ -27,10 +27,17 @@ export default function Home() {
           padding: (theme) => theme.spacing(3, 2),
         }}
       >
-        <Typography variant="h5">Welcome to the Fancy Store!</Typography>
+        <Typography variant="h5">Welcome to the Kite Spot!</Typography>
         <br />
         <Typography variant="body1">
-          Take a look at our wide variety of products.
+          We have all your kitesurfing needs right here!
+        </Typography>
+        <video width="300" height="600" controls>
+          <source src="https://storage.googleapis.com/lbf-project1-pictures/PXL_20250814_182048421.mp4" type="video/mp4"/>
+          Video not supported.
+          </video>
+        <Typography variant="body1">
+          Check out our products in action!
         </Typography>
       </Paper>
     </Box>

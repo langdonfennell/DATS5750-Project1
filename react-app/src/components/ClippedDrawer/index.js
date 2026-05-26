@@ -55,7 +55,7 @@ export default function ClippedDrawer() {
         >
           <Toolbar>
             <Typography variant="h6" noWrap>
-              Fancy Store
+              Kite Spot
             </Typography>
           </Toolbar>
         </AppBar>
